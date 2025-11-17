@@ -1,0 +1,85 @@
+site_name: Doxorubicin Meta-Analysis Pipeline
+site_description: Bioinformatics pipeline for differential expression and meta-analysis
+site_author: Chen Lab - MSU
+site_url: https://github.com/your-username/doxorubicin-pipeline
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+    - content.code.annotation
+    - content.code.copy
+    - toc.integrate
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+nav:
+  - Home:
+    - Overview: index.md
+    - Getting Started: getting-started.md
+    - Requirements: requirements.md
+    - Project Structure: project-structure.md
+  
+  - Pipeline Modules:
+    - Module 01 - Differential Expression: modules/module01-de-analysis.md
+    - Module 02a - Spearman Correlation: modules/module02a-spearman.md
+    - Module 02b - Jaccard Similarity: modules/module02b-jaccard.md
+    - Module 02c - GSEA Analysis: modules/module02c-gsea.md
+  
+  - Documentation:
+    - Output Files: documentation/output-files.md
+    - Visualization Guide: documentation/visualizations.md
+    - Troubleshooting: documentation/troubleshooting.md
+  
+  - Reference:
+    - API Documentation: reference/api.md
+    - Parameters: reference/parameters.md
+    - Contributing: reference/contributing.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/your-username
+    - icon: fontawesome/solid/paper-plane
+      link: mailto:your-email@msu.edu
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          options:
+            show_source: false
