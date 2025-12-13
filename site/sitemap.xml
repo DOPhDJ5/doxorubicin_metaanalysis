@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://github.com/your-username/doxorubicin-pipeline/</loc>
+         <lastmod>2025-11-17</lastmod>
+    </url>
+    <url>
+         <loc>https://github.com/your-username/doxorubicin-pipeline/deployment-guide/</loc>
+         <lastmod>2025-11-17</lastmod>
+    </url>
+    <url>
+         <loc>https://github.com/your-username/doxorubicin-pipeline/getting-started/</loc>
+         <lastmod>2025-11-17</lastmod>
+    </url>
+    <url>
+         <loc>https://github.com/your-username/doxorubicin-pipeline/requirements/</loc>
+         <lastmod>2025-11-17</lastmod>
+    </url>
+    <url>
+         <loc>https://github.com/your-username/doxorubicin-pipeline/modules/module01-de-analysis/</loc>
+         <lastmod>2025-11-17</lastmod>
+    </url>
+    <url>
+         <loc>https://github.com/your-username/doxorubicin-pipeline/modules/module02a-spearman/</loc>
+         <lastmod>2025-11-17</lastmod>
+    </url>
+    <url>
+         <loc>https://github.com/your-username/doxorubicin-pipeline/modules/module02b-jaccard/</loc>
+         <lastmod>2025-11-17</lastmod>
+    </url>
+    <url>
+         <loc>https://github.com/your-username/doxorubicin-pipeline/modules/module02c-gsea/</loc>
+         <lastmod>2025-11-17</lastmod>
+    </url>
+</urlset>
